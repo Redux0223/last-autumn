@@ -1,0 +1,12 @@
+<svg width="480" height="320" viewBox="0 0 480 320" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2f2430" />
+      <stop offset="100%" stop-color="#ffb347" />
+    </linearGradient>
+  </defs>
+  <rect width="480" height="320" rx="28" fill="url(#gradient)" />
+  <text x="40" y="110" fill="#ffe9c2" font-size="32" font-family="'Zen Maru Gothic', sans-serif">街灯记录者</text>
+  <text x="40" y="160" fill="#fff6da" font-size="18" font-family="'Zen Maru Gothic', sans-serif">提灯少年 · R</text>
+  <text x="40" y="220" fill="#fff3cb" font-size="16" font-family="'Zen Maru Gothic', sans-serif">新的故事在灯火下低声书写。</text>
+</svg>

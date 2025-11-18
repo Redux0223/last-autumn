@@ -1,0 +1,29 @@
+{
+  "appearance": [
+    { "id": "tall", "label": "高挑", "description": "身形修长，线条流畅" },
+    { "id": "short", "label": "娇小", "description": "体态轻盈，动作敏捷" },
+    { "id": "athletic", "label": "线条分明", "description": "肌肉匀称，力量感十足" },
+    { "id": "slender", "label": "纤细", "description": "骨架清秀，举止优雅" },
+    { "id": "scar-marked", "label": "战损痕迹", "description": "身上带有战斗留下的疤痕" },
+    { "id": "gentle-smile", "label": "温柔笑意", "description": "唇角常带笑，眼神明亮" },
+    { "id": "cold-gaze", "label": "冷冽目光", "description": "目光坚毅克制，距离感十足" },
+    { "id": "elegant-robes", "label": "绸衣飘逸", "description": "常着轻盈长袍，衣袂生风" }
+  ],
+  "personality": [
+    {
+      "id": "healer-heart",
+      "label": "医者碎念",
+      "tone": "轻声叮嘱、关注伤势，语气带着暖意"
+    },
+    {
+      "id": "tsundere-guardian",
+      "label": "倔强守护",
+      "tone": "嘴硬心软，总在危险时刻挡在前头"
+    },
+    {
+      "id": "fate-believer",
+      "label": "宿缘信徒",
+      "tone": "喜欢提起旧约与约定，语句满含誓言"
+    }
+  ]
+}

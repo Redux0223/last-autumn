@@ -1,0 +1,881 @@
+{
+  "scenes": [
+    {
+      "id": "scene-1",
+      "title": "序章：猎物们，我来了",
+      "meta": {
+        "time": "",
+        "location": "",
+        "summary": ""
+      },
+      "nodes": [
+        {
+          "id": "scene1-node1-inner",
+          "type": "INNER",
+          "text": "京城，我苏晚晚来了。三位人中龙凤，当朝权相秦卫士，富可敌国慕容轩，状元之才萧逸。传闻里个个都是天上谪仙，不好摘。可我偏要试试，这三朵高岭之花，我全都要摘下，让他们都成为我的裙下之臣。游戏，现在开始。",
+          "speaker": "苏晚晚",
+          "roleHint": "MC"
+        }
+      ]
+    },
+    {
+      "id": "scene-2",
+      "title": "场景 1：初遇 · 冰山一角",
+      "meta": {
+        "time": "酉时（傍晚 6 点）",
+        "location": "相府外僻静巷口，老槐树下。秦卫士倚树喘息，玄色官袍上血迹浸染，左臂中箭，神色冷峻如冰，周围倒着数名黑衣刺客。",
+        "summary": ""
+      },
+      "nodes": [
+        {
+          "id": "scene2-node1-meta",
+          "type": "META",
+          "text": "时间：酉时（傍晚 6 点）｜场景：相府外僻静巷口，老槐树下。秦卫士倚树喘息，玄色官袍上血迹浸染，左臂中箭，神色冷峻如冰，周围倒着数名黑衣刺客。"
+        },
+        {
+          "id": "scene2-node2-pref0",
+          "type": "NARRATION",
+          "text": "苏晚晚提着药箱，仿佛被眼前景象惊住，脚步一顿，药箱“哐当”落地。 （计划通第一步，英雄救美虽老套，但美人救英雄，可是百试不爽。秦卫士，你逃不出我的手掌心了。） 秦卫士警惕地抬眼，"
+        },
+        {
+          "id": "scene2-node3-dlg0",
+          "type": "DIALOGUE",
+          "speaker": "秦卫士",
+          "roleHint": "QIN",
+          "originalSpeaker": "锐利的目光像刀子一样刮过来",
+          "text": "谁？"
+        },
+        {
+          "id": "scene2-node4-pref1",
+          "type": "NARRATION",
+          "text": "苏晚晚连忙摆手，脸上写满“无辜”与“焦急”，快步上前。 （哎呀，这眼神，真想让人狠狠欺负……不对，是征服。得表现得柔弱一点，才能让他放下戒心。） 他刚靠近，"
+        },
+        {
+          "id": "scene2-node5-dlg1",
+          "type": "DIALOGUE",
+          "speaker": "秦卫士",
+          "roleHint": "QIN",
+          "originalSpeaker": "秦卫士就冷声喝止",
+          "text": "站住。别过来。"
+        },
+        {
+          "id": "scene2-node6-pref2",
+          "type": "NARRATION",
+          "text": "苏晚晚停下脚步，泫然欲泣，声音里带着颤抖。 秦卫士审视着她，目光在她朴素的衣裙和干净的药箱上流转，"
+        },
+        {
+          "id": "scene2-node7-dlg2",
+          "type": "DIALOGUE",
+          "speaker": "秦卫士",
+          "roleHint": "QIN",
+          "originalSpeaker": "最终还是因为伤势过重而松了口",
+          "text": "……过来。"
+        },
+        {
+          "id": "scene2-node8-pref3",
+          "type": "NARRATION",
+          "text": "苏晚晚立刻上前，蹲下身，打开药箱。她拿出金疮药，指尖沾上药粉，小心翼翼地靠近他的伤口。 （他身上的龙涎香真好闻，不愧是当朝权相。这肌肉……啧啧，手感一定很好。忍住，苏晚晚，现在不是想这个的时候。） 她的指尖无意间擦过他的手臂肌肤，秦卫士身体明显一僵。"
+        },
+        {
+          "id": "scene2-node9-dlg3",
+          "type": "DIALOGUE",
+          "speaker": "秦卫士",
+          "roleHint": "QIN",
+          "originalSpeaker": "秦卫士",
+          "text": "你做什么？"
+        },
+        {
+          "id": "scene2-node10-pref4",
+          "type": "NARRATION",
+          "text": "（哟，害羞了？一个大男人，碰一下就这么大反应。看来是个纯情冰山男，更好攻略了。） 苏晚晚手一抖，药粉洒了一些出来，她连忙道歉。 处理完伤口，她将一瓶药膏塞进秦卫士手里，还特意用指腹蹭了蹭他的手心。 就在这时，一辆华丽的马车驶过巷口，车帘被一只骨节分明的手掀开，露出慕容轩那张俊美又刻薄的脸。"
+        },
+        {
+          "id": "scene2-node11-dlg4",
+          "type": "DIALOGUE",
+          "speaker": "慕容轩",
+          "roleHint": "MURONG",
+          "originalSpeaker": "慕容轩嗤笑一声",
+          "text": "哟，这不是我们的秦大丞相吗？怎么如此狼狈？旁边这位……呵，又是一个想攀龙附凤的野麻雀。"
+        },
+        {
+          "id": "scene2-node12-pref5",
+          "type": "NARRATION",
+          "text": "（慕容轩！他也来了，正好，一箭双雕。不过这家伙的嘴还是这么毒，得想个办法治治他。） 秦卫士冷冷瞥了慕容轩一眼，并未答话，"
+        },
+        {
+          "id": "scene2-node13-dlg5",
+          "type": "DIALOGUE",
+          "speaker": "秦卫士",
+          "roleHint": "QIN",
+          "originalSpeaker": "只是对苏晚晚道",
+          "text": "多谢。诊金明日会送到府上。"
+        },
+        {
+          "id": "scene2-node14-tail",
+          "type": "NARRATION",
+          "text": "说完，便起身，运起轻功消失在巷口。 （就这么走了？连个名字都不问？没关系，反正你已经记住我了。慕容轩，现在轮到你了。） 慕容轩见秦卫士走了，顿觉无趣，放下车帘，马车也哒哒地离开了。 苏晚晚站在原地，捡起药箱，嘴边露出一抹势在必得的微笑。"
+        }
+      ]
+    },
+    {
+      "id": "scene-3",
+      "title": "场景 2：再遇 · 舌战骄阳",
+      "meta": {
+        "time": "次日上午",
+        "location": "京城最大的书斋“文渊阁”",
+        "summary": ""
+      },
+      "nodes": [
+        {
+          "id": "scene3-node1-meta",
+          "type": "META",
+          "text": "时间：次日上午｜场景：京城最大的书斋“文渊阁”"
+        },
+        {
+          "id": "scene3-node2-pref0",
+          "type": "NARRATION",
+          "text": "苏晚晚正在药材专区翻找一本孤本，萧逸一袭白衣，手持书卷，正与几位学子谈笑风生，阳光开朗，引得周围女子频频侧目。 （萧逸，表面如同暖阳，实则拒人千里。想攻略他，得找到他内心的那片阴影才行。他桌上那本书……《南疆异草录》？有意思。） 苏晚晚抱着自己刚买的书，假装不经意地路过萧逸身边，脚下一崴，“哎呀”一声，手里的书全洒落在地，其中一本正好滚到萧逸脚边。"
+        },
+        {
+          "id": "scene3-node3-dlg0",
+          "type": "DIALOGUE",
+          "speaker": "萧逸",
+          "roleHint": "XIAO",
+          "originalSpeaker": "萧逸身边的学子皱眉",
+          "text": "走路怎么不长眼睛？"
+        },
+        {
+          "id": "scene3-node4-pref1",
+          "type": "NARRATION",
+          "text": "萧逸却温和地笑了笑，弯腰捡起那本书，"
+        },
+        {
+          "id": "scene3-node5-dlg1",
+          "type": "DIALOGUE",
+          "speaker": "萧逸",
+          "roleHint": "XIAO",
+          "originalSpeaker": "递给苏晚晚",
+          "text": "姑娘，没事吧？"
+        },
+        {
+          "id": "scene3-node6-pref2",
+          "type": "NARRATION",
+          "text": "（演技满分。这笑容，简直是无差别攻击，可惜对我没用。不过，近看更好看了，皮肤真好。） 苏晚晚接过书，脸颊“微红”，低着头。 萧逸看到她手里的另一本书，正是自己也在找的《岐黄注疏》，"
+        },
+        {
+          "id": "scene3-node7-dlg2",
+          "type": "DIALOGUE",
+          "speaker": "萧逸",
+          "roleHint": "XIAO",
+          "originalSpeaker": "眼神微动",
+          "text": "姑娘也对医术感兴趣？"
+        },
+        {
+          "id": "scene3-node8-pref3",
+          "type": "NARRATION",
+          "text": "（上钩了！） 萧逸的笑容僵了一下，"
+        },
+        {
+          "id": "scene3-node9-dlg3",
+          "type": "DIALOGUE",
+          "speaker": "萧逸",
+          "roleHint": "XIAO",
+          "originalSpeaker": "但很快恢复如常",
+          "text": "姑娘说笑了，我只是对异闻杂记感兴趣罢了。姑娘慢走。"
+        },
+        {
+          "id": "scene3-node10-tail",
+          "type": "NARRATION",
+          "text": "（想关门？没那么容易。你的秘密，我迟早会知道。） 苏晚晚走后，萧逸脸上的笑容渐渐消失，他看着苏晚晚的背影，眼神变得深邃。"
+        }
+      ]
+    },
+    {
+      "id": "scene-4",
+      "title": "场景 3：冲突 · 满城风雨",
+      "meta": {
+        "time": "三日后",
+        "location": "京城最繁华的“锦绣坊”布庄",
+        "summary": ""
+      },
+      "nodes": [
+        {
+          "id": "scene4-node1-meta",
+          "type": "META",
+          "text": "时间：三日后｜场景：京城最繁华的“锦绣坊”布庄"
+        },
+        {
+          "id": "scene4-node2-pref0",
+          "type": "NARRATION",
+          "text": "慕容轩正为难一个不小心弄脏了他衣袍的小丫鬟，言语极尽刻薄，要求对方赔偿一百两银子。 小丫鬟吓得跪地求饶，周围的人敢怒不敢言。 （真是个恶劣的家伙。不过，这也是个提升我“美名”的好机会。英雄救美又来了，这次我是英雄。） 苏晚晚挤进人群。 慕容轩回头，看到是苏晚晚，"
+        },
+        {
+          "id": "scene4-node3-dlg0",
+          "type": "DIALOGUE",
+          "speaker": "苏晚晚",
+          "roleHint": "MC",
+          "originalSpeaker": "脸上露出讥讽的笑容",
+          "text": "我当是谁，原来是那天在巷口献殷勤的野麻雀。怎么，今天又想多管闲事？还是说，你看上本公子了，想用这种方式吸引我的注意？"
+        },
+        {
+          "id": "scene4-node4-pref1",
+          "type": "NARRATION",
+          "text": "（自恋狂。不过他这么说，正好给了我发挥的机会。） 苏晚晚拿出一百两银票，递给慕容轩。 慕容轩脸色一变，他缺的不是钱，是面子。苏晚晚此举，无疑是在打他的脸。 就在这时，"
+        },
+        {
+          "id": "scene4-node5-dlg1",
+          "type": "DIALOGUE",
+          "speaker": "苏晚晚",
+          "roleHint": "MC",
+          "originalSpeaker": "一个冷冽的声音传来",
+          "text": "锦绣坊内，禁止喧哗。"
+        },
+        {
+          "id": "scene4-node6-pref2",
+          "type": "NARRATION",
+          "text": "秦卫士不知何时出现，身边跟着几个官差。他看都没看慕容轩，目光落在苏晚晚身上，带着一丝探究。 （秦卫士也来了？太好了，男主们都到齐了，就差萧逸……） 人群外，萧逸正站在茶楼二楼，凭栏望着楼下发生的一切，嘴角勾起一抹玩味的笑。"
+        },
+        {
+          "id": "scene4-node7-dlg2",
+          "type": "DIALOGUE",
+          "speaker": "萧逸",
+          "roleHint": "XIAO",
+          "originalSpeaker": "秦卫士对官差道",
+          "text": "把寻衅滋事的人，都带回府衙。"
+        },
+        {
+          "id": "scene4-node8-dlg3",
+          "type": "DIALOGUE",
+          "speaker": "秦卫士",
+          "roleHint": "QIN",
+          "originalSpeaker": "慕容轩怒道",
+          "text": "秦卫士，你敢！"
+        },
+        {
+          "id": "scene4-node9-dlg4",
+          "type": "DIALOGUE",
+          "speaker": "秦卫士",
+          "roleHint": "QIN",
+          "originalSpeaker": "秦卫士冷声道",
+          "text": "有何不敢。"
+        },
+        {
+          "id": "scene4-node10-tail",
+          "type": "NARRATION",
+          "text": "眼看就要闹大，苏晚晚再次开口。 秦卫士深深地看了她一眼，最终挥了挥手，让官差退下。慕容轩冷哼一声，拂袖而去。 一场风波平息，苏晚晚成了京城百姓口中“有勇有谋、不畏强权”的奇女子。 （计划通。现在，三个人都对我印象深刻了。一个冷漠，一个傲娇，一个神秘。真是越来越好玩了。）"
+        }
+      ]
+    },
+    {
+      "id": "scene-5",
+      "title": "场景 4：危机 · 宫廷惊变",
+      "meta": {
+        "time": "盛夏 · 傍晚",
+        "location": "皇宫御花园，荷花池旁，正值宫中夜宴",
+        "summary": ""
+      },
+      "nodes": [
+        {
+          "id": "scene5-node1-meta",
+          "type": "META",
+          "text": "时间：盛夏 · 傍晚｜场景：皇宫御花园，荷花池旁，正值宫中夜宴"
+        },
+        {
+          "id": "scene5-node2-pref0",
+          "type": "NARRATION",
+          "text": "歌舞升平之际，数名舞女忽然发难，抽出袖中短剑刺向皇帝！场面瞬间大乱。 秦卫士离得最近，立刻拔剑护驾。慕容轩也难得地没躲，挡在一位受惊的公主身前。萧逸则不动声色地护着几位老臣后退。 （好机会！乱世出英雄，乱局……当然是出奇女子！我的男人们，我来保护你们了！） 一名刺客被秦卫士逼退，转而攻向他受伤的左臂。眼看就要得手，苏晚晚不知从何处冲出，用随身的药箱狠狠砸向刺客。 刺客吃痛，反手一剑划向苏晚晚。 （赌一把！富贵险中求，男人……也是险中求！） 说时迟那时快，秦卫士回身一剑挡开，但苏晚晚的衣袖还是被划破，渗出鲜血。 秦卫士将她拉到身后，声音冰冷，"
+        },
+        {
+          "id": "scene5-node3-dlg0",
+          "type": "DIALOGUE",
+          "speaker": "苏晚晚",
+          "roleHint": "MC",
+          "originalSpeaker": "却带着一丝不易察觉的急切",
+          "text": "你不要命了？！"
+        },
+        {
+          "id": "scene5-node4-pref1",
+          "type": "NARRATION",
+          "text": "（嘴上说不要，身体倒很诚实嘛。这不就来保护我了？） 混乱中，慕容轩为了保护公主，手臂也被划伤。他狼狈地退到柱子旁，正好看到苏晚晚在秦卫士身后。"
+        },
+        {
+          "id": "scene5-node5-dlg1",
+          "type": "DIALOGUE",
+          "speaker": "苏晚晚",
+          "roleHint": "MC",
+          "originalSpeaker": "慕容轩",
+          "text": "喂！那个野麻雀！你不是大夫吗？快过来给本公子包扎！"
+        },
+        {
+          "id": "scene5-node6-pref2",
+          "type": "NARRATION",
+          "text": "（哟，知道求我了？等着，先让秦卫士欠我个人情再说。） 刺客被尽数制服后，萧逸走了过来，看着苏晚晚手臂上的伤，"
+        },
+        {
+          "id": "scene5-node7-dlg2",
+          "type": "DIALOGUE",
+          "speaker": "苏晚晚",
+          "roleHint": "MC",
+          "originalSpeaker": "温和地说",
+          "text": "苏姑娘，你受伤了，我扶你去太医院吧。"
+        },
+        {
+          "id": "scene5-node8-tail",
+          "type": "NARRATION",
+          "text": "（三个男人都在我身边，谁能拒绝这种修罗场呢？不过，萧逸的关心，又有几分是真，几分是试探？） 最终，秦卫士不顾旁人目光，直接将苏晚晚打横抱起，快步走向太医院。 慕容轩在后面气得跳脚，萧逸则看着他们的背影，若有所思。 （秦卫士的怀抱，果然和想象中一样……安全。慕容轩，你就在后面吃醋吧。萧逸，你的心思，我总有一天会全部看透。这盘棋，越来越有意思了。）"
+        }
+      ]
+    },
+    {
+      "id": "scene-6",
+      "title": "场景 5：对峙 · 太医院风云",
+      "meta": {
+        "time": "宫廷惊变次日",
+        "location": "太医院，一间雅致的病房内。苏晚晚斜倚在床头，手臂上的伤口已经重新处理过，缠着上好的白纱。",
+        "summary": ""
+      },
+      "nodes": [
+        {
+          "id": "scene6-node1-meta",
+          "type": "META",
+          "text": "时间：宫廷惊变次日｜场景：太医院，一间雅致的病房内。苏晚晚斜倚在床头，手臂上的伤口已经重新处理过，缠着上好的白纱。"
+        },
+        {
+          "id": "scene6-node2-pref0",
+          "type": "NARRATION",
+          "text": "秦卫士端着一碗刚煎好的药，推门而入，看到的就是慕容轩翘着二郎腿，对苏晚晚挑三拣四的场景。"
+        },
+        {
+          "id": "scene6-node3-dlg0",
+          "type": "DIALOGUE",
+          "speaker": "苏晚晚",
+          "roleHint": "MC",
+          "originalSpeaker": "慕容轩",
+          "text": "我说你这女人到底会不会治病？本公子的伤口又疼又痒，是不是你上次给的药有问题？"
+        },
+        {
+          "id": "scene6-node4-pref1",
+          "type": "NARRATION",
+          "text": "（哼，一个大男人，破了点皮就大呼小叫。不过他越是这样，越显得幼稚可爱。对付这种人，得顺着毛摸。） 秦卫士将药碗重重地放在桌上，发出一声闷响。房间里的温度仿佛瞬间降了几度。"
+        },
+        {
+          "id": "scene6-node5-dlg1",
+          "type": "DIALOGUE",
+          "speaker": "秦卫士",
+          "roleHint": "QIN",
+          "originalSpeaker": "秦卫士",
+          "text": "慕容公子，这里是太医院，不是你家的后花园。苏姑娘是为了救我才受的傷，还请你放尊重些。"
+        },
+        {
+          "id": "scene6-node6-pref2",
+          "type": "NARRATION",
+          "text": "慕容轩“噌”"
+        },
+        {
+          "id": "scene6-node7-dlg2",
+          "type": "DIALOGUE",
+          "speaker": "慕容轩",
+          "roleHint": "MURONG",
+          "originalSpeaker": "地站起来",
+          "text": "秦卫士，你少拿官威压我！我不过是问问伤情，怎么就不尊重了？倒是你，一个大丞相，天天围着个来路不明的野……女人转，就不怕传出去有损官声？"
+        },
+        {
+          "id": "scene6-node8-pref3",
+          "type": "NARRATION",
+          "text": "（“来路不明”？他这是在提醒秦卫士调查我吗？有意思，越来越有意思了。正好，让秦卫士查，我苏晚晚的身世，可经得起任何查验。） 两人正剑拔弩张，萧逸提着一个食盒，笑意盈盈地走了进来，仿佛没有看到房间里的低气压。"
+        },
+        {
+          "id": "scene6-node9-dlg3",
+          "type": "DIALOGUE",
+          "speaker": "萧逸",
+          "roleHint": "XIAO",
+          "originalSpeaker": "萧逸",
+          "text": "这么热闹？我刚从‘百味楼’打包了些清淡的菜肴，想着苏姑娘受伤，饮食定要小心。秦大人，慕容公子，你们也一起来尝尝？"
+        },
+        {
+          "id": "scene6-node10-pref4",
+          "type": "NARRATION",
+          "text": "他将食盒打开，几样精致小菜的香气瞬间冲淡了房里的火药味。 （萧逸，真是个和事佬。不对，他才不是。他这是在隔岸观火，顺便……试探我们三人的关系。这个男人，比秦卫士和慕容轩加起来都难对付。）"
+        },
+        {
+          "id": "scene6-node11-dlg4",
+          "type": "DIALOGUE",
+          "speaker": "秦卫士",
+          "roleHint": "QIN",
+          "originalSpeaker": "秦卫士",
+          "text": "不必了。"
+        },
+        {
+          "id": "scene6-node12-dlg5",
+          "type": "DIALOGUE",
+          "speaker": "秦卫士",
+          "roleHint": "QIN",
+          "originalSpeaker": "慕容轩",
+          "text": "谁要吃你的东西！"
+        },
+        {
+          "id": "scene6-node13-tail",
+          "type": "NARRATION",
+          "text": "三个男人，三种态度，目光在空中交汇，撞出无形的火花。他们同时看向病床上的苏晚晚，等着她表态。 （这……就是传说中的修罗场吗？太刺激了！我该先对谁“示好”呢？这是一个关键的选择，将直接影响后续的攻略难度。）"
+        }
+      ]
+    },
+    {
+      "id": "scene-7",
+      "title": "场景 6：秘辛 · 南疆的线索",
+      "meta": {
+        "time": "出院后，又三日",
+        "location": "苏晚晚的“回春堂”医馆内。",
+        "summary": ""
+      },
+      "nodes": [
+        {
+          "id": "scene7-node1-meta",
+          "type": "META",
+          "text": "时间：出院后，又三日｜场景：苏晚晚的“回春堂”医馆内。"
+        },
+        {
+          "id": "scene7-node2-pref0",
+          "type": "NARRATION",
+          "text": "苏晚晚正在整理从宫里带回来的医书，一本不起眼的札记从书中掉了出来，正是萧逸之前在看的《南疆异草录》的抄本。 （他故意留下的？还是不小心掉的？不管怎样，这都是一个绝佳的突破口。） 她翻开书，里面记录了各种南疆的奇花异草，其中一种名为“蚀心蛊”的毒草，让她目光一凝。书上说，中此蛊者，平日与常人无异，但每月月圆之夜，便会心痛如绞，若无特制解药，不出三年，便会五脏衰竭而死。 书中还夹着一张纸条，"
+        },
+        {
+          "id": "scene7-node3-dlg0",
+          "type": "DIALOGUE",
+          "speaker": "上面只有一个",
+          "roleHint": "NPC",
+          "originalSpeaker": "上面只有一个字",
+          "text": "寻"
+        },
+        {
+          "id": "scene7-node4-pref1",
+          "type": "NARRATION",
+          "text": "。 （寻？寻什么？解药？还是……下毒之人？萧逸，你到底藏着什么秘密？这蚀心蛊，和你又有什么关系？） 正在此时，医馆的门被推开，萧逸走了进来，脸上依旧是那副温和的笑容。"
+        },
+        {
+          "id": "scene7-node5-dlg1",
+          "type": "DIALOGUE",
+          "speaker": "萧逸",
+          "roleHint": "XIAO",
+          "originalSpeaker": "萧逸",
+          "text": "苏姑娘，你的伤好些了吗？我路过，顺便来看看。"
+        },
+        {
+          "id": "scene7-node6-pref2",
+          "type": "NARRATION",
+          "text": "他目光扫过苏晚晚手里的书，眼神深处闪过一丝不易察觉的紧张。 （他果然是为了这本书来的。我该如何应对？是直接摊牌，还是继续装傻？直接摊牌可能会逼走他，但装傻……又会错失良机。） 萧逸接过书，"
+        },
+        {
+          "id": "scene7-node7-dlg2",
+          "type": "DIALOGUE",
+          "speaker": "萧逸",
+          "roleHint": "XIAO",
+          "originalSpeaker": "状似无意地翻了翻",
+          "text": "一本闲书罢了，讲些神神怪怪的东西，苏姑娘信这个？"
+        },
+        {
+          "id": "scene7-node8-pref3",
+          "type": "NARRATION",
+          "text": "（他在试探我。如果我说信，他会觉得我发现了什么。如果我说不信……） 萧逸收起书，"
+        },
+        {
+          "id": "scene7-node9-dlg3",
+          "type": "DIALOGUE",
+          "speaker": "萧逸",
+          "roleHint": "XIAO",
+          "originalSpeaker": "笑容不变",
+          "text": "苏姑娘果然是医者，只信眼见为实。不打扰你看诊了，我先告辞。"
+        },
+        {
+          "id": "scene7-node10-tail",
+          "type": "NARRATION",
+          "text": "他转身离开，苏晚晚看着他的背影，陷入沉思。 （他一定有问题。蚀心蛊……月圆之夜……下一个月圆之夜，就是验证我猜想的时候。）"
+        }
+      ]
+    },
+    {
+      "id": "scene-8",
+      "title": "场景 7：反击 · 财富的游戏",
+      "meta": {
+        "time": "又两日后",
+        "location": "回春堂外，人声鼎沸。",
+        "summary": ""
+      },
+      "nodes": [
+        {
+          "id": "scene8-node1-meta",
+          "type": "META",
+          "text": "时间：又两日后｜场景：回春堂外，人声鼎沸。"
+        },
+        {
+          "id": "scene8-node2-pref0",
+          "type": "NARRATION",
+          "text": "慕容轩的商队将回春堂围得水泄不通，他本人则坐在一张太师椅上，手摇折扇，一副势在必得的样子。"
+        },
+        {
+          "id": "scene8-node3-dlg0",
+          "type": "DIALOGUE",
+          "speaker": "慕容轩",
+          "roleHint": "MURONG",
+          "originalSpeaker": "慕容轩",
+          "text": "苏晚晚，本公子给你两个选择。一，把你这破医馆卖给我，我出十倍的价钱。二，我现在就让你这医馆开不下去。你信不信，我能买下京城所有的药材，让你无药可用？"
+        },
+        {
+          "id": "scene8-node4-pref1",
+          "type": "NARRATION",
+          "text": "（用钱砸我？慕容轩，你也太小看我苏晚晚了。你以为有钱就无所不能吗？今天，我就教教你怎么做人。） 周围的百姓议论纷纷，都为苏晚晚捏了一把汗。 苏晚晚却不慌不忙地走了出来。"
+        },
+        {
+          "id": "scene8-node5-dlg1",
+          "type": "DIALOGUE",
+          "speaker": "苏晚晚",
+          "roleHint": "MC",
+          "originalSpeaker": "慕容轩被她气得脸色发青",
+          "text": "你……你不知好歹！来人，去，把城南所有药铺的甘草、当归、黄芪……全都给我买下来！"
+        },
+        {
+          "id": "scene8-node6-pref2",
+          "type": "NARRATION",
+          "text": "（果然是小孩子脾气。不过，我早有准备。） 苏晚晚拿出一张告示，"
+        },
+        {
+          "id": "scene8-node7-dlg2",
+          "type": "DIALOGUE",
+          "speaker": "苏晚晚",
+          "roleHint": "MC",
+          "originalSpeaker": "贴在医馆门口",
+          "text": "回春堂今日起，开启‘义诊’。凡持有‘贫户证明’者，看病抓药，分文不取。药材有限，先到先得。"
+        },
+        {
+          "id": "scene8-node8-pref3",
+          "type": "NARRATION",
+          "text": "此言一出，人群瞬间沸腾了！许多穷苦百姓纷纷跪下磕头。 慕容轩的脸彻底黑了。他可以买断药材，但他能阻止苏晚晚用自己现有的药材行善积德吗？他要是敢拦，明天就会被全京城的唾沫星子淹死。"
+        },
+        {
+          "id": "scene8-node9-dlg3",
+          "type": "DIALOGUE",
+          "speaker": "苏晚晚",
+          "roleHint": "MC",
+          "originalSpeaker": "慕容轩",
+          "text": "你……你算计我！"
+        },
+        {
+          "id": "scene8-node10-tail",
+          "type": "NARRATION",
+          "text": "（是你自己送上门来的。我不仅要你的钱，还要你的心。想攻略你这种傲娇男，就得先把他引以为傲的东西，踩在脚下。） 慕容轩气得拂袖而去。但他没走多远，就躲在暗处，看着苏晚晚在人群中有条不紊地问诊、施药，阳光洒在她身上，仿佛镀了一层金光。他看得有些出神，连自己都没发现，嘴角那抹不屑的讥笑，不知何时已经消失了。"
+        }
+      ]
+    },
+    {
+      "id": "scene-9",
+      "title": "场景 8：暗涌 · 瘟疫的阴影",
+      "meta": {
+        "time": "半月后，月圆之夜",
+        "location": "京城郊外，乱葬岗。",
+        "summary": ""
+      },
+      "nodes": [
+        {
+          "id": "scene9-node1-meta",
+          "type": "META",
+          "text": "时间：半月后，月圆之夜｜场景：京城郊外，乱葬岗。"
+        },
+        {
+          "id": "scene9-node2-pref0",
+          "type": "NARRATION",
+          "text": "苏晚晚换上一身夜行衣，悄悄来到乱葬岗。她怀疑，京城最近出现的几例“怪病”，可能与蚀心蛊有关。而月圆之夜，是最好的观察时机。 忽然，她听到一阵压抑的、痛苦的呻吟。循声望去，竟看到萧逸正靠在一块墓碑上，脸色惨白，浑身冷汗，死死地按住自己的胸口。 （果然！他真的中了蚀心蛊！到底是谁对他下的毒？又为什么要用这么歹毒的手段？） 苏晚晚刚想上前，另一道身影比她更快。 秦卫士一身玄衣，如同鬼魅般出现在萧逸面前，"
+        },
+        {
+          "id": "scene9-node3-dlg0",
+          "type": "DIALOGUE",
+          "speaker": "苏晚晚",
+          "roleHint": "MC",
+          "originalSpeaker": "声音冷得像冰",
+          "text": "萧状元，别来无恙。"
+        },
+        {
+          "id": "scene9-node4-pref1",
+          "type": "NARRATION",
+          "text": "萧逸看到他，"
+        },
+        {
+          "id": "scene9-node5-dlg1",
+          "type": "DIALOGUE",
+          "speaker": "萧逸",
+          "roleHint": "XIAO",
+          "originalSpeaker": "脸上露出一丝苦笑",
+          "text": "秦……丞相……你怎么会在这里？"
+        },
+        {
+          "id": "scene9-node6-dlg2",
+          "type": "DIALOGUE",
+          "speaker": "萧逸",
+          "roleHint": "XIAO",
+          "originalSpeaker": "秦卫士",
+          "text": "我该问你，你在这里做什么？或者说，你在等什么人？"
+        },
+        {
+          "id": "scene9-node7-tail",
+          "type": "NARRATION",
+          "text": "（秦卫士也在调查萧逸！他们之间到底有什么恩怨？这潭水，比我想象的还要深。） 就在两人对峙之时，苏晚晚不小心踩到一根枯枝，发出了轻微的声响。 “谁？！”秦卫士和萧逸同时喝道。 （被发现了！怎么办？是出去，还是继续躲着？出去的话，就要同时面对这两个心思深沉的男人。但躲着……一旦被他们发现，后果更不堪设想。）"
+        }
+      ]
+    },
+    {
+      "id": "scene-10",
+      "title": "scene 9：夜探相府 · 疗伤的暧昧",
+      "meta": {
+        "time": "乱葬岗事件次日夜",
+        "location": "丞相府，秦卫士的书房。烛火通明，他正在处理公务，左臂的旧伤似乎因昨夜的打斗而有些开裂。",
+        "summary": ""
+      },
+      "nodes": [
+        {
+          "id": "scene10-node1-meta",
+          "type": "META",
+          "text": "时间：乱葬岗事件次日夜｜场景：丞相府，秦卫士的书房。烛火通明，他正在处理公务，左臂的旧伤似乎因昨夜的打斗而有些开裂。"
+        },
+        {
+          "id": "scene10-node2-pref0",
+          "type": "NARRATION",
+          "text": "苏晚晚提着药箱，以“复诊”的名义，畅通无阻地进入了丞相府。 （秦卫士果然没有把我供出来。他心里，已经开始有我的一席之地了。今晚，就是我将这块地盘扩大的好时机。） 她走进书房，一股淡淡的血腥味混合着墨香传来。 秦卫士抬起头，眼神里有一丝惊讶，但并未阻止。他解开衣袍，露出结实的胸膛和包扎着伤口的左臂。 苏晚晚走上前，小心翼翼地解开他手臂上的纱布，伤口果然有些发炎。 （他的身材……比想象中还要好。苏晚晚，稳住！你可是来办正事的！） 她的指尖清凉，带着药膏的香气，轻轻涂抹在他的伤口上。两人的距离极近，呼吸可闻。"
+        },
+        {
+          "id": "scene10-node3-dlg0",
+          "type": "DIALOGUE",
+          "speaker": "秦卫士",
+          "roleHint": "QIN",
+          "originalSpeaker": "秦卫士的声音有些沙哑",
+          "text": "昨晚，你为何会去乱葬岗？"
+        },
+        {
+          "id": "scene10-node4-tail",
+          "type": "NARRATION",
+          "text": "（他在试探我！我该怎么回答？说实话？还是编一个理由？说实话可能会让他更加信任我，但也可能暴露我的目的。） 苏晚晚为他重新包扎好伤口，打了个漂亮的结。 她说完，不等秦卫士回应，便提着药箱告辞。秦卫士看着她离去的背影，下意识地抚摸了一下手臂上那个漂亮的结，眼神晦暗不明。"
+        }
+      ]
+    },
+    {
+      "id": "scene-11",
+      "title": "场景 10：商人的邀约 · 意外的联手",
+      "meta": {
+        "time": "义诊风波后数日",
+        "location": "京城最有名的酒楼“望江楼”的雅间内。",
+        "summary": ""
+      },
+      "nodes": [
+        {
+          "id": "scene11-node1-meta",
+          "type": "META",
+          "text": "时间：义诊风波后数日｜场景：京城最有名的酒楼“望江楼”的雅间内。"
+        },
+        {
+          "id": "scene11-node2-pref0",
+          "type": "NARRATION",
+          "text": "苏晚晚收到一张署名“慕容”的请柬。她按时赴约，推开雅间的门，看到慕容轩正临窗而坐，桌上摆满了精致的菜肴。 （鸿门宴？不像。这家伙，又想耍什么花招？） 慕容轩见她来了，难得地没有冷嘲热讽，而是示意她坐下。"
+        },
+        {
+          "id": "scene11-node3-dlg0",
+          "type": "DIALOGUE",
+          "speaker": "慕容轩",
+          "roleHint": "MURONG",
+          "originalSpeaker": "慕容轩",
+          "text": "坐吧。别以为本公子请你吃饭是看得起你。我只是……有笔生意想跟你谈。"
+        },
+        {
+          "id": "scene11-node4-pref1",
+          "type": "NARRATION",
+          "text": "（生意？我一个开医馆的，跟你这个富可敌国的商人有什么生意好谈？除非……）"
+        },
+        {
+          "id": "scene11-node5-dlg1",
+          "type": "DIALOGUE",
+          "speaker": "慕容轩",
+          "roleHint": "MURONG",
+          "originalSpeaker": "慕容轩给她倒了一杯茶",
+          "text": "聪明。京城的瘟疫，你应该比我更清楚。官府的药材供给不足，城外的流民越来越多。我出钱，你出力，我们合作开一个‘善堂’，专门收治那些贫民。利润……三七分，你七我三。"
+        },
+        {
+          "id": "scene11-node6-pref2",
+          "type": "NARRATION",
+          "text": "（他竟然想做善事？不对，他不是这种人。他这么做，一定有别的目的。是为了名声？还是为了……对付秦卫士？） 慕容轩被她看得有些不自在，"
+        },
+        {
+          "id": "scene11-node7-dlg2",
+          "type": "DIALOGUE",
+          "speaker": "秦卫士",
+          "roleHint": "QIN",
+          "originalSpeaker": "别过脸去",
+          "text": "你别想多了！我只是觉得……这是一个赚钱的好机会！能赚钱又能赚名声，何乐而不为？你到底干不干，给句痛快话！"
+        },
+        {
+          "id": "scene11-node8-pref3",
+          "type": "NARRATION",
+          "text": "（嘴硬心软的家伙。不过，跟他合作，确实是目前最好的选择。我需要他的财力，来推行我的计划。） 慕容轩嘴角抑制不住地上扬，但很快又压了下去，"
+        },
+        {
+          "id": "scene11-node9-dlg3",
+          "type": "DIALOGUE",
+          "speaker": "慕容轩",
+          "roleHint": "MURONG",
+          "originalSpeaker": "恢复了那副傲慢的样子",
+          "text": "哼，算你识相。契约在此，签字画押吧。"
+        },
+        {
+          "id": "scene11-node10-tail",
+          "type": "NARRATION",
+          "text": "苏晚晚拿起笔，签下自己的名字。两人正式结成临时的“盟友”。"
+        }
+      ]
+    },
+    {
+      "id": "scene-12",
+      "title": "场景 11：假面舞会 · 危险的游戏",
+      "meta": {
+        "time": "善堂成立后，瘟疫暂缓，宫中为安抚人心举办假面舞会",
+        "location": "皇宫宴会厅，人人戴着各式华丽的面具，灯火辉煌，歌舞升平。",
+        "summary": ""
+      },
+      "nodes": [
+        {
+          "id": "scene12-node1-meta",
+          "type": "META",
+          "text": "时间：善堂成立后，瘟疫暂缓，宫中为安抚人心举办假面舞会｜场景：皇宫宴会厅，人人戴着各式华丽的面具，灯火辉煌，歌舞升平。"
+        },
+        {
+          "id": "scene12-node2-pref0",
+          "type": "NARRATION",
+          "text": "苏晚晚戴着一张银色的蝴蝶面具，在人群中穿梭。她今天来，不为跳舞，只为寻找真相。 （这种场合，最适合秘密交谈。不知道我的三位“猎物”，今晚会给我带来什么样的惊喜。） 一个戴着金色雄狮面具的男人向她走来，邀她共舞。从他身上那股熟悉的、嚣张的香料味，苏晚晚立刻猜出了他的身份。 （慕容轩。他怎么认出我的？还是说，他只是随便邀请一个看得顺眼的？） 两人滑入舞池。"
+        },
+        {
+          "id": "scene12-node3-dlg0",
+          "type": "DIALOGUE",
+          "speaker": "慕容轩",
+          "roleHint": "MURONG",
+          "originalSpeaker": "慕容轩在她耳边低语",
+          "text": "别装了，苏晚晚。就算你化成灰，我也认得你。你今晚，很美。"
+        },
+        {
+          "id": "scene12-node4-pref1",
+          "type": "NARRATION",
+          "text": "（哟，会说情话了？看来我们的合作，进展得不错嘛。） 一曲舞毕，一个戴着黑色苍鹰面具的男人，不着痕迹地接替了慕容轩的位置。他一言不发，只是带着苏晚晚旋转，舞步沉稳有力。 （这股压迫感……是秦卫士。他来做什么？警告我？还是……） 秦卫士在她耳边，"
+        },
+        {
+          "id": "scene12-node5-dlg1",
+          "type": "DIALOGUE",
+          "speaker": "秦卫士",
+          "roleHint": "QIN",
+          "originalSpeaker": "用只有两人能听到的声音说",
+          "text": "瘟疫的源头，查到了。与南疆有关。萧逸，就是南疆人。"
+        },
+        {
+          "id": "scene12-node6-pref2",
+          "type": "NARRATION",
+          "text": "（果然！一切都指向了南疆，指向了萧逸。秦卫士这是在……向我透露消息？他开始信任我了。） 舞曲切换，一个戴着白色狐狸面具的男人，微笑着向她伸出手。 （萧逸。他终于来了。今晚，我一定要从他嘴里，套出点什么。） 萧逸的舞步轻快而温柔，他像一个真正的舞者，带着苏晚晚在舞池中飞扬。"
+        },
+        {
+          "id": "scene12-node7-dlg2",
+          "type": "DIALOGUE",
+          "speaker": "苏晚晚",
+          "roleHint": "MC",
+          "originalSpeaker": "萧逸",
+          "text": "苏姑娘，今晚的你，像一只误入凡尘的精灵。"
+        },
+        {
+          "id": "scene12-node8-tail",
+          "type": "NARRATION",
+          "text": "（嘴真甜。可惜，我是来索命的罗刹。） 舞会结束，苏晚晚独自一人站在露台上吹风，脑海里整理着今晚得到的信息。 南疆、瘟疫、蚀心蛊、萧逸的身份……这一切，到底有什么关联？ （谜底，就快要揭晓了。）"
+        }
+      ]
+    },
+    {
+      "id": "scene-13",
+      "title": "场景 12：真相大白 · 致命的围剿",
+      "meta": {
+        "time": "假面舞会次日",
+        "location": "城郊，一处废弃的义庄。",
+        "summary": ""
+      },
+      "nodes": [
+        {
+          "id": "scene13-node1-meta",
+          "type": "META",
+          "text": "时间：假面舞会次日｜场景：城郊，一处废弃的义庄。"
+        },
+        {
+          "id": "scene13-node2-pref0",
+          "type": "NARRATION",
+          "text": "苏晚晚用“蚀心蛊”的解药为诱饵，约萧逸在此见面。同时，她也通知了秦卫士。 （摊牌的时候到了。不管你们之间有什么恩怨情仇，今天，都要在我苏晚晚面前，做个了断。） 萧逸如约而至。他看着苏晚晚，脸上的笑容第一次消失了，取而代之的是一种深深的疲惫。"
+        },
+        {
+          "id": "scene13-node3-dlg0",
+          "type": "DIALOGUE",
+          "speaker": "苏晚晚",
+          "roleHint": "MC",
+          "originalSpeaker": "萧逸",
+          "text": "你都知道了？"
+        },
+        {
+          "id": "scene13-node4-pref1",
+          "type": "NARRATION",
+          "text": "秦卫士也从暗处走了出来，手按在腰间的佩剑上。"
+        },
+        {
+          "id": "scene13-node5-dlg1",
+          "type": "DIALOGUE",
+          "speaker": "秦卫士",
+          "roleHint": "QIN",
+          "originalSpeaker": "秦卫士",
+          "text": "萧逸，或者说，南疆的二皇子。你潜伏在京城，到底有何目的？这场瘟疫，是不是你的手笔？"
+        },
+        {
+          "id": "scene13-node6-dlg2",
+          "type": "DIALOGUE",
+          "speaker": "萧逸",
+          "roleHint": "XIAO",
+          "originalSpeaker": "萧逸苦笑一声",
+          "text": "丞相大人果然厉害，这么快就查到了我的身份。没错，我就是南疆的二皇子，萧彻。但我从未想过要伤害任何人。这场瘟疫，是我的皇兄，为了逼我回去，所设下的毒计。他用‘蚀心蛊’控制我，又在京城散播改良过的蛊毒，引发瘟疫，就是为了嫁祸于我，逼我就范。"
+        },
+        {
+          "id": "scene13-node7-pref3",
+          "type": "NARRATION",
+          "text": "（原来如此！一切都说得通了。他不是坏人，他也是……受害者。） 就在这时，数十名黑衣蒙面人从天而降，将三人团团围住。"
+        },
+        {
+          "id": "scene13-node8-dlg3",
+          "type": "DIALOGUE",
+          "speaker": "黑衣头目",
+          "roleHint": "NPC",
+          "originalSpeaker": "为首之人发出一声冷笑",
+          "text": "二皇子，大皇子有令，既然您不肯回去，那就永远留在这里吧！哦，对了，还有尊贵的秦丞相，以及……这位多管闲事的苏姑娘，你们就一起为二皇子陪葬吧！"
+        },
+        {
+          "id": "scene13-node9-pref4",
+          "type": "NARRATION",
+          "text": "（被包围了！这是……死局吗？） 秦卫士拔出佩剑，将苏晚晚护在身后。萧逸也捡起一根木棍，挡在另一侧。"
+        },
+        {
+          "id": "scene13-node10-dlg4",
+          "type": "DIALOGUE",
+          "speaker": "苏晚晚",
+          "roleHint": "MC",
+          "originalSpeaker": "秦卫士",
+          "text": "苏晚晚，待会儿我跟萧逸拖住他们，你找机会跑！"
+        },
+        {
+          "id": "scene13-node11-dlg5",
+          "type": "DIALOGUE",
+          "speaker": "苏晚晚",
+          "roleHint": "MC",
+          "originalSpeaker": "萧逸",
+          "text": "没错，苏姑娘，你快走！此事与你无关！"
+        },
+        {
+          "id": "scene13-node12-tail",
+          "type": "NARRATION",
+          "text": "（走？我苏晚晚的字典里，可没有“临阵脱逃”这四个字。我的男人们，怎么能在我面前受伤呢？）"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+<svg width="480" height="320" viewBox="0 0 480 320" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#20484f" />
+      <stop offset="100%" stop-color="#6ed0b6" />
+    </linearGradient>
+  </defs>
+  <rect width="480" height="320" rx="28" fill="url(#gradient)" />
+  <text x="40" y="110" fill="#f2fff6" font-size="32" font-family="'Zen Maru Gothic', sans-serif">暗巷护愈</text>
+  <text x="40" y="160" fill="#ffffff" font-size="18" font-family="'Zen Maru Gothic', sans-serif">苏晚晚 · SR</text>
+  <text x="40" y="220" fill="#d9fff2" font-size="16" font-family="'Zen Maru Gothic', sans-serif">药香驱散夜雾，守护你的脉搏。</text>
+</svg>

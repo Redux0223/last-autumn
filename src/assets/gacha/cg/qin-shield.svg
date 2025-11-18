@@ -1,0 +1,12 @@
+<svg width="480" height="320" viewBox="0 0 480 320" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1a2f47" />
+      <stop offset="100%" stop-color="#4ea7ff" />
+    </linearGradient>
+  </defs>
+  <rect width="480" height="320" rx="28" fill="url(#gradient)" />
+  <text x="40" y="110" fill="#d9f1ff" font-size="32" font-family="'Zen Maru Gothic', sans-serif">护念之盾</text>
+  <text x="40" y="160" fill="#ffffff" font-size="18" font-family="'Zen Maru Gothic', sans-serif">秦卫士 · SR</text>
+  <text x="40" y="220" fill="#d9f1ff" font-size="16" font-family="'Zen Maru Gothic', sans-serif">御花园的剑光被盾墙分流。</text>
+</svg>

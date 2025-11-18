@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <rect width="320" height="200" fill="#2c1400" />
+  <linearGradient id="sand" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#f6c27a" />
+    <stop offset="1" stop-color="#d8863b" />
+  </linearGradient>
+  <path d="M0 130c60-20 120-20 180 0s120 20 140 10v60H0z" fill="url(#sand)" />
+  <circle cx="240" cy="60" r="38" fill="#ffd27f" opacity="0.85" />
+  <path d="M30 150c20-8 40-8 60 0s40 8 60 0" stroke="#fbe1b3" stroke-width="6" fill="none" opacity="0.4" />
+</svg>

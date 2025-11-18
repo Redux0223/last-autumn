@@ -1,0 +1,12 @@
+<svg width="480" height="320" viewBox="0 0 480 320" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1b3640" />
+      <stop offset="100%" stop-color="#4dc0d1" />
+    </linearGradient>
+  </defs>
+  <rect width="480" height="320" rx="28" fill="url(#gradient)" />
+  <text x="40" y="110" fill="#e6fbff" font-size="32" font-family="'Zen Maru Gothic', sans-serif">星灯守候</text>
+  <text x="40" y="160" fill="#f0feff" font-size="18" font-family="'Zen Maru Gothic', sans-serif">苏晚晚 · SR</text>
+  <text x="40" y="220" fill="#def6fb" font-size="16" font-family="'Zen Maru Gothic', sans-serif">石桌上的温茶等你归来。</text>
+</svg>

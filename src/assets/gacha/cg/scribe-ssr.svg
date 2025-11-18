@@ -1,0 +1,12 @@
+<svg width="480" height="320" viewBox="0 0 480 320" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1b1938" />
+      <stop offset="100%" stop-color="#6a6bff" />
+    </linearGradient>
+  </defs>
+  <rect width="480" height="320" rx="28" fill="url(#gradient)" />
+  <text x="40" y="110" fill="#e9e8ff" font-size="32" font-family="'Zen Maru Gothic', sans-serif">星夜记事官</text>
+  <text x="40" y="160" fill="#ffffff" font-size="18" font-family="'Zen Maru Gothic', sans-serif">记录者 · SSR</text>
+  <text x="40" y="220" fill="#e5e4ff" font-size="16" font-family="'Zen Maru Gothic', sans-serif">他将你的抉择写入星象册页。</text>
+</svg>

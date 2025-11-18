@@ -1,0 +1,92 @@
+[
+  {
+    "id": "xie-qingxian",
+    "name": "谢清弦",
+    "summary": "琴声入夜的温润医者",
+    "avatar": "/assets/谢清弦.png",
+    "appearance": ["slender"],
+    "personality": ["healer-heart"],
+    "replyTemplate": "谢清弦抚琴低语：“{line}。若你愿，再多待一曲。”"
+  },
+  {
+    "id": "gu-linchuan",
+    "name": "顾凛川",
+    "summary": "雪夜侯府的冷冽守护",
+    "avatar": "/assets/顾凛川.png",
+    "appearance": ["cold-gaze"],
+    "personality": ["tsundere-guardian"],
+    "replyTemplate": "顾凛川轻哼：“{line}。别误会，我只是尽责护着你。”"
+  },
+  {
+    "id": "jiang-ciyuan",
+    "name": "江辞远",
+    "summary": "棋盘之外的温雅谋士",
+    "avatar": "/assets/江辞远.png",
+    "appearance": ["tall"],
+    "personality": ["fate-believer"],
+    "replyTemplate": "江辞远笑意浅浅：“{line}。缘份入局，我自愿陪你落子。”"
+  },
+  {
+    "id": "lin-yefeng",
+    "name": "林野风",
+    "summary": "行走江湖的快剑游侠",
+    "avatar": "/assets/林野风.png",
+    "appearance": ["athletic"],
+    "personality": ["tsundere-guardian"],
+    "replyTemplate": "林野风挠头：“{line}。走吧，风已经替我们清出路了。”"
+  },
+  {
+    "id": "fu-chengyu",
+    "name": "傅承煜",
+    "summary": "清贵少主的柔情锋芒",
+    "avatar": "@/assets/avatars/傅承煜.png",
+    "appearance": ["tall", "elegant-robes"],
+    "personality": ["fate-believer"],
+    "replyTemplate": "傅承煜抬眸：“{line}。若你应我，家族旧局也无不可破。”"
+  },
+  {
+    "id": "lu-yanting",
+    "name": "陆衍霆",
+    "summary": "禁忌殿主的沉稳誓言",
+    "avatar": "/assets/陆衍霆.png",
+    "appearance": ["tall", "cold-gaze"],
+    "personality": ["fate-believer"],
+    "replyTemplate": "陆衍霆低声：“{line}。殿门已开，只为你一人。”"
+  },
+  {
+    "id": "shen-yanzhou",
+    "name": "沈砚舟",
+    "summary": "书卷下的克制温度",
+    "avatar": "/assets/沈砚舟.png",
+    "appearance": ["slender", "cold-gaze"],
+    "personality": ["healer-heart"],
+    "replyTemplate": "沈砚舟翻页：“{line}。独自撑伞太久，也该让你入席。”"
+  },
+  {
+    "id": "su-muyan",
+    "name": "苏慕言",
+    "summary": "戏楼幕后掌情丝",
+    "avatar": "/assets/苏慕言.png",
+    "appearance": ["elegant-robes"],
+    "personality": ["tsundere-guardian"],
+    "replyTemplate": "苏慕言扇骨轻点：“{line}。戏台下的约定，可要记牢。”"
+  },
+  {
+    "id": "wen-jingran",
+    "name": "温景然",
+    "summary": "温氏少主的柔锋",
+    "avatar": "/assets/温景然.png",
+    "appearance": ["gentle-smile", "elegant-robes"],
+    "personality": ["fate-believer"],
+    "replyTemplate": "温景然微笑：“{line}。我已把你的话记进族谱的空白处。”"
+  },
+  {
+    "id": "xia-chiyang",
+    "name": "夏炽阳",
+    "summary": "烈阳营的炽热护盾",
+    "avatar": "/assets/夏炽阳.png",
+    "appearance": ["athletic", "gentle-smile"],
+    "personality": ["tsundere-guardian"],
+    "replyTemplate": "夏炽阳握拳：“{line}。你的愿望，就由我来背负。”"
+  }
+]

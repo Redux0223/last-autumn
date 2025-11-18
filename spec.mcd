@@ -1,0 +1,411 @@
+﻿# Ultimate 参考品牌 Visual Language Spec (spec.mcd)
+
+## 0. 鐩爣涓庤寖鍥?
+
+- **鐩爣**
+  - 灏?`www.参考品牌.io` 瀹樼綉鐨勮瑙夎瑷€锛堥鑹层€佸瓧浣撲笌鎺掔増銆佸竷灞€銆佷氦浜掍笌鍔ㄦ晥锛夌郴缁熸€у鐢ㄥ埌 `ultimate` 娓告垙澹充笌妯″紡 HUD 涓€?
+  - 淇濇寔鐜版湁銆屽儚绱?HUD銆嶇粨鏋勪笌淇℃伅鏋舵瀯涓嶅彉锛屼粎閲嶆瀯瑙嗚灞傦紙tokens + 鏍峰紡 +缁勪欢鐨偆锛夈€?
+- **閫傜敤鑼冨洿**
+  - 椤圭洰璺緞锛歚ultimate/`锛圴ue 3 + Vite SPA锛夈€?
+  - 椤甸潰灞傦細Shell Landing锛坄ShellLanding.vue`锛変笌鍚勬ā寮忚矾鐢变笅鐨勪富 HUD 鐣岄潰銆?
+  - UI 灞傦細鎵€鏈変綅浜?`src/shared/ui` 鐨?HUD 缁勪欢锛屼互鍙婁緷璧栧畠浠殑灞€閮ㄦ牱寮忋€?
+
+---
+
+## 1. 瑙嗚璇█瀵归綈 参考品牌 瀹樼綉
+
+### 1.1 鍝佺墝姘旇川涓庤皟鎬?
+
+- **鍩鸿皟**
+  - 鏆栫背鑹茬焊璐ㄨ儗鏅€侀粦鑹插ⅷ姘存枃瀛椼€佽交寰疄楠屽绉戞妧鎰熴€?
+  - 淇濇寔鍏嬪埗锛氬ぇ閮ㄥ垎鍖哄煙涓轰綆楗卞拰涓€ц壊锛屽皬闈㈢Н楂橀ケ鍜?参考品牌 涓昏壊浣滀负 CTA銆?
+- **涓庣幇鏈夊儚绱?HUD 鐨勫叧绯?*
+  - HUD 鐨勭粨鏋勩€佸儚绱犳劅杈规銆?px/8px 鏍呮牸淇濈暀銆?
+  - 鑹插僵/瀛椾綋/鍔ㄦ晥閲囩敤 参考品牌 瀹樼綉鏂规锛屽舰鎴愩€孴avus 脳 鍍忕礌 HUD銆嶆潅蹇楀紡娣峰悎椋庢牸銆?
+
+### 1.2 参考品牌 鈫?Ultimate Token 鏄犲皠
+
+- 参考品牌 CSS 鏉ユ簮锛?
+  - `cdn.prod.website-files.com/.../2025-参考品牌-staging...css`
+- 鏄犲皠鍏崇郴锛?
+  - `--primatives--pc-plastic-1: #f7f4ef` 鈫?`--color-bg-page`
+  - `--themes--background-v1: #f3eee7` 鈫?`--color-bg-alt`
+  - `--primatives--pc-plastic-2: #eae5de` 鈫?`--color-bg-section`
+  - `--primatives--static-white: #ffffff` 鈫?`--color-surface-white`
+  - `--primatives--hardware-gray-9: #28292a` 鈫?`--color-text-main`
+  - `--primatives--terminal-black: #140206` 鈫?`--color-border-strong`
+  - `--primatives--bubbletech-4: #ff6183` 鈫?`--color-accent-primary`
+  - 参考品牌 杈呭姪钃濅笌 HUD 鐜版湁钃濈郴缁熶竴涓?`--color-accent-blue`銆?
+
+---
+
+## 2. 璁捐 Token 瑙勮寖锛圕olors / Typography / Spacing / Elevation锛?
+
+### 2.1 鍏ㄥ眬 CSS 鍙橀噺锛圕olors锛?
+
+淇敼 / 鎵╁睍 `src/style.css` 涓殑 `:root`锛岄伒寰細
+
+- **椤甸潰涓庤〃闈?*
+  - `--color-bg-page: #f7f4ef;`  // 参考品牌 鑳屾櫙锛屽榻?`--primatives--pc-plastic-1`
+  - `--color-bg-alt: #f3eee7;`   // 娆＄骇鑳屾櫙锛屽榻?`--themes--background-v1`
+  - `--color-bg-section: #eae5de;` // 鍒嗗尯鑳屾櫙锛屽榻?`--primatives--pc-plastic-2`
+  - `--color-surface-white: #fffdfb;`
+
+- **鏂囨湰涓庤竟妗?*
+  - `--color-text-main: #28292a;`
+  - `--color-text-muted: rgba(40, 41, 42, 0.72);`
+  - `--color-text-subtle: rgba(40, 41, 42, 0.56);`
+  - `--color-border-strong: #140206;`
+  - `--color-border-subtle: rgba(0, 0, 0, 0.1);`锛堜繚鐣?HUD 鐜版湁杞竟妗嗘劅锛?
+  - `--window-border-thickness: 1px;`銆渀2px`锛堜繚鎸佸儚绱?HUD 纭竟绾匡級銆?
+
+- **鍝佺墝涓庣姸鎬?*
+  - `--color-accent-primary: #ff6183;`   // 参考品牌 涓?CTA 绮?
+  - `--color-accent-blue: #007aff;`      // 杈呭姪钃濓紝鐢ㄤ簬杞挱鎺т欢绛?
+  - `--color-status-success: #4f8b71;`
+  - `--color-status-warning: #c48737;`
+  - `--color-status-danger: #af4c4c;`
+  - `--color-status-info: #537aa3;`
+
+- **妯″紡涓婚锛堟部鐢?HUD 鍘熸湁鎰忎箟锛屼粎棰滆壊瀵归綈 参考品牌 鏌斿拰搴︼級**
+  - `--color-mode-story: #8ea4be;`
+  - `--color-mode-gacha: #c1a07a;`
+  - `--color-mode-maker: #d3a0af;`
+  - `--color-mode-explorer: #93b299;`
+
+### 2.2 瀛椾綋涓庢帓鐗?Tokens
+
+鍦?`:root` 涓墿灞?/ 璋冩暣瀛椾綋鍙橀噺锛屼娇鍏跺榻?参考品牌 瀹樼綉璁捐璇█锛?
+
+- **Font families**
+  - `--font-family-sans-primary: "Suisse Intl", Arial, sans-serif;`
+  - `--font-family-display-serif: Perfectlynineties, Georgia, serif;`
+  - `--font-family-compact-sans: "Fk Raster Grotesk Compact Blended", Arial, sans-serif;`
+  - `--font-family-pixel: 'Zpix', 'Press Start 2P', 'HarmonyOS Sans', system-ui, sans-serif;`  // 淇濈暀鍍忕礌 HUD 澶囩敤
+  - 鏄犲皠鍒扮幇鏈夊彉閲忥細
+    - `--font-family-base: var(--font-family-sans-primary);`
+    - `--font-family-heading: var(--font-family-display-serif);`
+
+- **瀛楀彿灞傜骇锛堟闈㈢锛?*
+  - `--font-size-display-xl: clamp(4rem, 6vw, 5.5rem);`  // 参考品牌 Hero H1
+  - `--font-size-display-lg: clamp(3rem, 5vw, 4rem);`    // H2
+  - `--font-size-heading-md: 2.5rem;` // H3/H4 鍖洪棿
+  - `--font-size-heading-sm: 2rem;`   // H5/H6 鍖洪棿
+  - `--font-size-body: 1rem;`         // 16px
+  - `--font-size-body-sm: 0.875rem;`  // 14px
+  - `--font-size-caption: 0.75rem;`   // Label / Eyebrow
+
+- **琛岄珮涓庨棿璺?*
+  - `--line-height-body: 1.5;`
+  - `--line-height-heading-tight: 1.1;`
+  - 娈甸棿璺濆缓璁細`margin-block: 1rem`锛?6px锛夈€渀1.5rem`锛?4px锛夈€?
+
+- **浣跨敤绾︽潫**
+  - Shell Landing 涓庡ぇ鏍囬鍖哄煙锛?
+    - 涓绘爣棰橈細`font-family: var(--font-family-display-serif);`锛屼笉鍔犵矖锛岄潬瀛楀彿涓庣暀鐧借〃杈惧眰绾с€?
+    - 瀵艰埅 / 鏍囩 / 灏忔寜閽細`font-family: var(--font-family-compact-sans); text-transform: uppercase; letter-spacing: 0.06em;`
+  - 妯″紡鍐?HUD 涓昏鏂囨湰锛?
+    - 鍙互娣风敤 `--font-family-sans-primary` 涓?`--font-family-pixel`锛屾牴鎹彲璇绘€ч渶姹傞€夌敤銆?
+
+### 2.3 鏍呮牸涓庨棿璺?Tokens
+
+娌跨敤鐜版湁鍍忕礌鍗曚綅锛岀害鏉熶负 参考品牌 椋庢牸鐨?Editorial 甯冨眬锛?
+
+- **鍩虹鍗曚綅**
+  - `--pixel-unit: 4px;`
+  - `--space-1..8` 淇濇寔鐜版湁瀹氫箟锛?px 鐨勫€嶆暟锛夈€?
+- **鍏ㄥ眬瀹瑰櫒**
+  - `max-width: 1120px;`銆渀1200px;`
+  - `padding-inline: 24px;`锛堢Щ鍔ㄧ鑷姩 clamp锛夈€?
+- **Section 闂磋窛**
+  - 姣忎釜涓?Section锛歚padding-block: 80px`銆渀120px`锛圖esktop锛夛紝鍦?Token 涓粺涓€涓猴細
+    - `--section-padding-vertical-lg: 6rem;`锛?6px锛?
+    - `--section-padding-vertical-md: 4rem;`
+
+### 2.4 闃村奖涓庣珛浣撴劅
+
+鍙傝€?参考品牌 Buttons + Cards锛?
+
+- 瀹氫箟锛?
+  - `--shadow-soft: 0 6px 16px rgba(66, 60, 50, 0.2);`
+  - `--shadow-strong: 0 8px 20px rgba(76, 72, 60, 0.3);`
+- 浣跨敤锛?
+  - 涓?HUD 绐楀彛锛坄UiWindow`锛夛細`box-shadow: 0 0 0 1px var(--color-border-subtle), inset 0 0 0 1px rgba(255,255,255,0.24);`
+  - 浜や簰鍗＄墖锛坄UiCard` 涓?`interactive`锛夛細鍙犲姞 `--shadow-strong`銆?
+
+---
+
+## 3. 鍏ㄥ眬鏍峰紡瀹炵幇锛圔ody / App 鏍硅妭鐐癸級
+
+### 3.1 Body 涓?HTML
+
+鍦?`src/style.css` 涓‘淇濓細
+
+- `html { scroll-behavior: smooth; }`
+- `body`锛?
+  - `background-color: var(--color-bg-page);`
+  - `border: 8px solid var(--color-bg-page);`锛堝彲閫夛紝鍚?参考品牌 澶栬竟妗嗚嚧鏁級
+  - `font-family: var(--font-family-base);`
+  - `color: var(--color-text-main);`
+  - `font-size: var(--font-size-body);`
+  - `line-height: var(--line-height-body);`
+  - 鑳屾櫙鍥炬鍙繚鐣欏綋鍓嶅儚绱犵綉鏍兼笎鍙橈紝浠ュ急鍖栭€忔槑搴︿笌 参考品牌 绾告劅铻嶅悎銆?
+
+### 3.2 App 瀹瑰櫒
+
+- `#app`锛?
+  - `min-height: 100vh;`
+  - 鍐呴儴棣栧眰甯冨眬缁勪欢浣跨敤 `main-container` 绫伙紝鎺у埗琛岄暱涓庡乏鍙崇暀鐧姐€?
+
+---
+
+## 4. 甯冨眬瑙勮寖锛圠ayout锛?
+
+### 4.1 Main Container
+
+瀹氫箟涓€涓彲澶嶇敤瀹瑰櫒绫伙紝鍦?Shell 涓庡悇妯″紡 Page 涓娇鐢細
+
+- `.main-container`锛?
+  - `max-width: 1120px;`
+  - `margin: 0 auto;`
+  - `padding-inline: 24px;`
+  - Mobile 浣跨敤 `clamp` 淇濊瘉宸﹀彸鐣欑櫧涓嶅皬浜?16px銆?
+
+ShellLanding 涓殑 `.shell-page` 宸叉帴杩戣缁撴瀯锛岃皟鏁翠负澶嶇敤 `.main-container` 绾︽潫銆?
+
+### 4.2 Section 缁撴瀯涓庤妭濂?
+
+- 姣忎釜 Section 鐢变互涓嬮儴鍒嗙粍鎴愶細
+  - Section Label锛坄text-eyebrow` 鏍峰紡锛?
+  - 涓绘爣棰橈紙Display Serif锛?
+  - 鍓爣棰?/ 鎻忚堪
+  - 鍐呭鍖哄煙锛堝崱鐗囨爡鏍?/ 鍥炬枃娣锋帓锛夈€?
+- 鑳屾櫙鑺傚锛?
+  - 浜ゆ浛浣跨敤 `--color-bg-page` / `--color-bg-alt` / `--color-bg-section` 浣滀负 Section 鑳屾櫙銆?
+
+### 4.3 Shell & HUD 甯冨眬
+
+- Shell Landing Hero锛坄ShellLanding.vue` 涓?`UiWindow`锛夛細
+  - 宸﹀垪锛氭爣棰?+ meta 淇℃伅 + 涓?CTA銆?
+  - 鍙冲垪锛氬綋鍓嶆ā寮忛瑙堝崱鐗囷紙`UiCard`锛夈€?
+- 妯″紡椤甸潰锛?
+  - 椤堕儴鍥哄畾 HUD 绐楀彛锛坄UiWindow`锛変綔涓烘ā寮忔爣棰樹笌鍏抽敭鐘舵€佸睍绀恒€?
+  - 涓嬫柟浣跨敤 `UiPanel` / `UiCard` 鏍呮牸灞曠ず涓嶅悓绯荤粺妯″潡锛堝墽鎯?/ 鍗℃睜 / 宸ュ潑 / 鎺㈢储锛夈€?
+
+---
+
+## 5. 缁勪欢绾ц鑼冿紙Components锛?
+
+### 5.1 瀵艰埅涓?Brand锛堣嫢鍚庣画寮曞叆 Nav 缁勪欢锛?
+
+- 缁撴瀯锛?
+  - 宸︼細Logo / 椤圭洰鍚嶏紙`Last Autumn`锛夈€?
+  - 鍙筹細妯″紡蹇嵎鍏ュ彛 / 璁剧疆鎸夐挳銆?
+- 鏂囨湰椋庢牸锛?
+  - 浣跨敤 `--font-family-compact-sans`锛屽瓧璺濇斁澶с€佸叏閮ㄥぇ鍐欍€?
+
+### 5.2 UiButton 鈫?参考品牌 Button
+
+鐩爣锛歚UiButton` 鐨勫瑙備笌浜や簰琛屼负鍚?参考品牌 `.button` 闈犻綈锛屽悓鏃剁淮鎸佸儚绱?HUD 鐨勮竟妗嗕笌绔嬩綋鎰熴€?
+
+- **鍩虹鏍峰紡**锛坄.ui-button`锛?
+  - 瀛椾綋锛歚font-family: var(--font-family-compact-sans);`
+  - 鏂囨湰锛歚text-transform: uppercase; letter-spacing: 0.06em;`
+  - 杈规锛歚border: var(--window-border-thickness) solid var(--button-border);`
+  - 鑳屾櫙锛氱嚎鎬ф笎鍙橈紝涓婃祬涓嬫繁锛屾帴杩?参考品牌 涓绘寜閽瑙夈€?
+
+- **Primary 鍙樹綋**锛坄variant="primary"`锛岄粯璁わ級
+  - 鑳屾櫙锛歍avus 涓?CTA 鑹茬郴锛屽锛?
+    - `--btn-bg-top: #ffe1eb;`
+    - `--btn-bg-bottom: #ff6183;`
+  - 鏂囨湰锛歚color: var(--color-black);`
+
+- **Secondary / Ghost 鍙樹綋**
+  - Secondary锛氫娇鐢?`--color-bg-section`锛堟垨鍦?2.1 涓柊澧?`--color-button-secondary-bg`锛変綔涓鸿儗鏅紝杈规鍑忓急銆?
+  - Ghost锛氳儗鏅€忔槑鎴栬繎浼艰儗鏅壊锛屼粎淇濈暀杈规涓庢枃瀛楋紝閫傜敤浜庢绾?CTA銆?
+
+- **浜や簰鐘舵€?*
+  - Hover锛?
+    - `transform: translate(1px, 1px);`
+    - `box-shadow: 0 0 0 1px var(--color-border-strong);`
+  - Active锛?
+    - `transform: translate(1px, 2px);`
+    - `box-shadow: none;`
+  - Disabled锛?
+    - 缁存寔褰撳墠瀹炵幇锛氶檷浣庝笉閫忔槑搴︼紝绂佺敤 hover/active 鍔ㄦ晥銆?
+
+### 5.3 UiCard 鈫?参考品牌 Research / Feature Card
+
+- 缁撴瀯锛欳ard 鍐呴儴甯冨眬閬靛惊锛?
+  - 椤堕儴锛歚UiBadge` 浣滀负绫诲埆鏍囩銆?
+  - 涓棿锛氭爣棰?+ 鎽樿鏂囨湰銆?
+  - 搴曢儴锛氳緟鍔╀俊鎭垨 CTA 閾炬帴銆?
+
+- 瑙嗚锛?
+  - 鑳屾櫙锛歚background: var(--color-bg-panel);`
+  - 杈规锛歚border: var(--window-border-thickness) solid var(--color-border-strong);`
+  - 闃村奖锛氫娇鐢?`--shadow-soft`锛宨nteractive 鐘舵€佸彔鍔?`--shadow-strong`銆?
+
+- Accent 鍙樹綋锛坄accent` prop锛?
+  - `story/gacha/maker/explorer` 瀵瑰簲浣跨敤妯″紡涓婚鑹诧紝鑳屾櫙绾挎€ф笎鍙樹笌 `UiBadge` 淇濇寔涓€鑷淬€?
+
+- 浜や簰锛?
+  - `interactive=true` 鏃讹細
+    - Hover锛氳交寰笂绉伙紙`translateY(-3px)`锛? 闃村奖澧炲己銆?
+    - Active锛氭仮澶嶅師浣嶏紝闃村奖鍥炶惤銆?
+
+### 5.4 UiWindow 鈫?Editorial HUD Window
+
+- Titlebar锛?
+  - Eyebrow 浣跨敤 `text-eyebrow` 鏍峰紡锛堝皬瀛楀彿銆佸ぇ瀛楄窛銆佸叏澶у啓锛夈€?
+  - Title 浣跨敤 Display Serif锛屽瓧鍙峰搴?`--font-size-subtitle` 鎴栨洿澶э紝瑙嗕笂涓嬫枃鑰屽畾銆?
+
+- Body锛?
+  - 榛樿浣跨敤 `UiPanel` + `UiCard` 浣滀负鍐呭瀛愮粍浠讹紝淇濇寔鏂囨湰琛岄暱鍦?60銆?0 瀛楃鍐呫€?
+
+### 5.5 UiPanel / UiBadge / UiSegmentedControl
+
+- `UiPanel`锛?
+  - 鑳屾櫙涓庤竟妗嗛伒寰?Colors Token锛屼娇鐢?`--color-bg-elevated` / `--color-bg-muted`銆?
+
+- `UiBadge`锛?
+  - 瀛椾綋浣跨敤 compact sans锛屼笂涓?padding 杈冨皬锛屽叏閮ㄥぇ鍐欙紝瀛楄窛澧炲ぇ銆?
+  - tone 鍙樹綋瀵瑰簲妯″紡涓婚鑹诧紝涓?`UiCard` 鐨?accent 娓愬彉涓€鑷淬€?
+
+- `UiSegmentedControl`锛?
+  - 鏇夸唬閮ㄥ垎 Tab / Filter 鎺т欢锛岃儗鏅笌杈规鍙傝€?参考品牌 鎺т欢锛?
+    - 闈炴縺娲绘寜閽細閫忔槑鑳屾櫙 + 杈规銆?
+    - 婵€娲绘寜閽細娴呰壊娓愬彉鑳屾櫙 + 娣辫壊鏂囧瓧銆?
+
+---
+
+## 6. 鍔ㄦ晥涓庝氦浜掕鑼冿紙Motion & Interaction锛?
+
+### 6.1 鍏ㄥ眬 Transition
+
+- 鎵€鏈夊彲浜や簰鍏冪礌锛堟寜閽€佸崱鐗囥€佸鑸摼鎺ワ級缁熶竴浣跨敤锛?
+  - `transition: all 150ms ease-out;` 鎴栫粍浠剁骇鍒媶鍒嗭紙transform / box-shadow / background锛夈€?
+
+### 6.2 Hover / Active 琛屼负
+
+- 鎸夐挳锛坄UiButton`锛夛細
+  - Hover锛氳竟妗嗗拰闃村奖鐣ュ寮猴紝杞诲井浣嶇Щ銆?
+  - Active锛氭ā鎷熸寜鍘嬶紝鍚戜笅骞崇Щ 1銆?px锛岄槾褰卞噺寮便€?
+
+- 鍗＄墖锛坄UiCard` 浜や簰鐗堬級锛?
+  - Hover锛氫笂绉?2銆?px锛岄槾褰卞姞娣憋紝杈规棰滆壊寮哄寲銆?
+  - Active锛氫綅缃仮澶嶏紝闃村奖鍑忓急銆?
+
+- Segmented Control锛?
+  - 鐐瑰嚮鍦?150ms 鍐呭畬鎴愮姸鎬佸垏鎹紝閬垮厤杩囦簬澶嶆潅鐨勫姩鐢汇€?
+
+### 6.3 鏂囨杩涘叆鍔ㄧ敾锛圫hell Landing锛?
+
+- ShellLanding 鐜版湁 `mode-summary__word` 鍔ㄦ晥淇濈暀锛屼絾灏嗗叾姝ｅ紡瑙勮寖鍖栵細
+  - 鍒濆锛歚filter: blur(10px); opacity: 0; transform: translateY(5px);`
+  - 缁堟€侊細`filter: blur(0); opacity: 1; transform: translateY(0);`
+  - 寤惰繜锛歚animation-delay: var(--delay, 0s);`锛屾瘡涓崟璇?0.02s 閫掑銆?
+
+### 6.4 婊氬姩浣撻獙
+
+- 椤甸潰绾ф粴鍔ㄤ娇鐢?`scroll-behavior: smooth;`銆?
+- Section 杩涘叆瑙嗗彛鏃跺闇€鍔ㄦ晥锛岀粺涓€浣跨敤杞诲害 fade / slide锛屼笉寮曞叆澶у箙缂╂斁鎴栨棆杞€?
+
+---
+
+## 7. 鍝嶅簲寮忚鑼冿紙Responsive锛?
+
+### 7.1 鏂偣
+
+- Desktop: `>= 1200px`
+- Tablet: `768px鈥?199px`
+- Mobile: `<= 767px`
+
+### 7.2 Shell Landing
+
+- Desktop锛?
+  - Hero 涓ゅ垪甯冨眬锛氬乏鏂囧瓧鍙虫ā寮忓崱鐗囥€?
+- Tablet锛?
+  - 涓ゅ垪浠嶅彲淇濈暀锛屼絾鍒楀鏇存帴杩?1:1锛屾爡鏍奸棿璺濆噺灏忋€?
+- Mobile锛?
+  - 鍗曞垪甯冨眬锛?
+    - Brand / 鏍囬缃《灞呬腑銆?
+    - 妯″紡鍗＄墖绾靛悜閾烘帓锛孋TA 鎸夐挳瀹藉害鑷冲皯 `80%` 瀹瑰櫒瀹藉害銆?
+
+### 7.3 妯″紡 HUD
+
+- 鏍稿績 HUD 鍖哄潡鍦?Mobile 涓嬫敼涓虹旱鍚戝爢鍙狅紝閬垮厤妯悜婊氬姩銆?
+- 浣跨敤 `UiPanel` 灏嗕笉鍚屾ā鍧楀垎缁勶紝淇濊瘉姣忎釜 Panel 涓婁笅闂磋窛涓€鑷淬€?
+
+---
+
+## 8. 瀹炵幇娓呭崟锛圛mplementation Checklist锛?
+
+### 8.1 Token 涓庡叏灞€鏍峰紡
+
+- [ ] 鏇存柊 `src/style.css`锛?
+  - [ ] 瀵归綈棰滆壊 Tokens锛?.1锛夈€?
+  - [ ] 娣诲姞瀛椾綋涓庡瓧鍙?Tokens锛?.2锛夈€?
+  - [ ] 璋冩暣鏍呮牸涓?Section 闂磋窛鍙橀噺锛?.3锛夈€?
+  - [ ] 淇濈暀鍍忕礌缃戞牸鑳屾櫙锛屼絾寮卞寲浠ヨ创杩戠焊璐ㄦ劅銆?
+
+### 8.2 Shell Landing 瑙嗚鍚屾 参考品牌
+
+- [ ] 鍦?`ShellLanding.vue`锛?
+  - [ ] 浣跨敤 Display Serif 瀛椾綋娓叉煋涓昏鏍囬銆?
+  - [ ] 灏嗗搧鐗?Logo / Label 璋冩暣涓?compact sans + uppercase + 閫傚綋 letter-spacing銆?
+  - [ ] 璋冩暣 `.shell-page` 浠ュ鐢?`.main-container`锛岀粺涓€琛岄暱鍜屽乏鍙崇暀鐧姐€?
+  - [ ] 纭繚 mode card 浣跨敤 `UiCard` + `UiBadge`锛屽苟鍚敤浜や簰娓愬彉鑳屾櫙銆?
+
+### 8.3 Shared UI 缁勪欢鎹㈣偆
+
+- [ ] `UiButton.vue`锛?
+  - [ ] 寮曞叆 参考品牌 椋庢牸鐨?primary / secondary / ghost 鍙樹綋銆?
+  - [ ] 鏍规嵁 Tokens 璋冩暣鑳屾櫙娓愬彉涓庤竟妗嗛鑹层€?
+  - [ ] 缁熶竴 hover/active 鍔ㄦ晥涓?150ms ease-out銆?
+
+- [ ] `UiCard.vue`锛?
+  - [ ] 浣跨敤 参考品牌 鏌斿拰娓愬彉涓庨槾褰遍厤缃€?
+  - [ ] 鏄庣‘ accent 鏄犲皠鍒版ā寮忎富棰樿壊銆?
+
+- [ ] `UiWindow.vue`锛?
+  - [ ] Title 閮ㄥ垎鍒囨崲涓?Display Serif銆?
+  - [ ] Eyebrow 缁熶竴澶嶇敤 `text-eyebrow` 瑙勮寖銆?
+
+- [ ] `UiBadge.vue` / `UiSegmentedControl.vue`锛?
+  - [ ] 瀛椾綋鏀逛负 compact sans锛屽ぇ鍐?+ 鍔犲瀛楄窛銆?
+  - [ ] 鑳屾櫙/杈规棰滆壊瀵归綈妯″紡涓婚 Tokens銆?
+
+### 8.4 妯″紡椤甸潰閫傞厤
+
+- [ ] 鍦?`src/modes` 涓嬬殑鍚勬ā寮忎富椤甸潰涓細
+  - [ ] 妫€鏌ユ墍鏈夋寜閽娇鐢?`UiButton` 鏇夸唬鍘熺敓 `<button>`銆?
+  - [ ] 鍗＄墖涓庨潰鏉垮敖閲忎娇鐢?`UiCard` / `UiPanel`銆?
+  - [ ] 鑻ユ湁鑷畾涔夐鑹诧紝鏀逛负閫氳繃 Tokens 瀹氫箟鐨?CSS 鍙橀噺銆?
+
+### 8.5 QA 楠岃瘉
+
+- [ ] 瀵规瘮 `www.参考品牌.io` 棣栭〉锛?
+  - [ ] 妫€鏌ラ〉闈㈣儗鏅€佸瓧浣撱€佹寜閽瑙夋槸鍚︽暣浣撲繚鎸?参考品牌 鍝佺墝鎰熴€?
+  - [ ] 鏍稿浜や簰涓庡姩鏁堣妭濂忔槸鍚︾粺涓€锛堟椂闀?/ 缂撳姩鏇茬嚎锛夈€?
+- [ ] 鍦?Desktop / Tablet / Mobile 涓嬩氦浜掓祴璇?Shell 涓庡悇妯″紡 HUD锛岀‘璁ゅ竷灞€涓庡彲璇绘€с€?
+
+---
+
+## 9. 渚濊禆涓庢敞鎰忎簨椤?
+
+- **瀛椾綋寮曞叆涓庣増鏉?*
+  - 璁捐涓婃帹鑽愪娇鐢?Suisse Intl / Perfectlynineties / Fk Raster Grotesk Compact Blended銆?
+  - 宸ョ▼瀹炵幇鏃跺繀椤荤‘璁ょ増鏉冧笌鍙敤鏉ユ簮锛堣嚜鎵樼 @font-face 鎴栧悎娉?CDN锛夛紝鑻ユ棤娉曚娇鐢紝鍒欙細
+    - `--font-family-sans-primary` 鍙€€鍖栦负 `system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;`
+    - `--font-family-display-serif` 鍙€€鍖栦负 `"Georgia", "Times New Roman", serif;`
+    - `--font-family-compact-sans` 鍙€€鍖栦负 `var(--font-family-sans-primary)`銆?
+- **Token 鍛藉悕鐨勪竴鑷存€?*
+  - 鏈?spec 涓嚭鐜扮殑璁捐 Tokens 鍧囧簲闆嗕腑瀹氫箟鍦?`src/style.css` 鐨?`:root` 涓紝涓嶅簲鍦ㄧ粍浠跺唴鍚勮嚜纭紪鐮侀鑹?瀛楀彿銆?
+  - 鑻ユ柊澧炴寜閽浉鍏?Tokens锛堝 `--color-button-secondary-bg`锛夛紝闇€鍚屾鏇存柊 2.1 Colors 灏忚妭鎻忚堪銆?
+- **涓嶇洿鎺ヤ緷璧?参考品牌 绾夸笂 CSS**
+  - 鏈」鐩笉搴斿湪杩愯鏃剁洿鎺ュ姞杞?参考品牌 瀹樼綉 CSS 鏂囦欢锛屼粎鎶婂叾涓殑棰滆壊/鎺掔増瑙勫垯鎶借薄涓烘湰鍦?Tokens 涓庣粍浠舵牱寮忋€?
+- **鍍忕礌 HUD 绾︽潫**
+  - 鍦ㄤ换浣?参考品牌 瑙嗚澧炲己涓嬩粛闇€婊¤冻锛氫富 HUD 杈规閬靛畧 1鈥?px 鐩磋杈规銆?px/8px spacing 鏍呮牸锛屼互鍙婁笉浼氬嚭鐜板ぇ鍦嗚銆佺幓鐠冩嫙鐗╃瓑涓庡儚绱?HUD 鍐茬獊鐨勬晥鏋?
+
+

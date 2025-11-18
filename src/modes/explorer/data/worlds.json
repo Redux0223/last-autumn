@@ -1,0 +1,202 @@
+[
+  {
+    "id": "world-xiangfu",
+    "name": "暮春·丞相府巷口",
+    "theme": "巷口夜色与初遇",
+    "previewImage": "/assets/xiangfu-spring.png",
+    "backgroundImage": "/assets/xiangfu-spring.png",
+    "npcCount": 4,
+    "npcs": [
+      {
+        "id": "npc-qin",
+        "name": "秦卫士",
+        "archetype": "冷峻丞相",
+        "baseTraits": ["谨慎", "克制", "受伤"],
+        "portrait": "/assets/qin-guard.png",
+        "backgroundPrompt": "暮春傍晚被暗卫所伤，习惯把情绪藏在袖口血迹之间。"
+      },
+      {
+        "id": "npc-su",
+        "name": "苏晚晚",
+        "archetype": "医馆小姐",
+        "baseTraits": ["温柔", "果决", "医者"],
+        "portrait": "/assets/su-healer.png",
+        "backgroundPrompt": "拎着药箱冲入血泊，她认定那是幼时救命恩人。"
+      },
+      {
+        "id": "npc-murong",
+        "name": "慕容轩",
+        "archetype": "风雅商贾",
+        "baseTraits": ["刻薄", "护短"],
+    "portrait": "/assets/顾凛川.png",
+        "backgroundPrompt": "马车帘下的讥笑，掩不住他对秦卫士的暗暗较劲。"
+      },
+      {
+        "id": "npc-guard",
+        "name": "秦府侍卫",
+        "archetype": "忠诚护卫",
+        "baseTraits": ["严谨", "沉默"],
+    "portrait": "/assets/傅承煜.png",
+        "backgroundPrompt": "看着苏小姐的忙碌手势，第一次怀疑守则是否太冷。"
+      }
+    ]
+  },
+  {
+    "id": "world-yuhua",
+    "name": "盛夏·御花园危机",
+    "theme": "剑光与护念",
+    "previewImage": "/assets/御花园危机.png",
+    "backgroundImage": "/assets/御花园危机.png",
+    "npcCount": 3,
+    "npcs": [
+      {
+        "id": "npc-assassin",
+        "name": "潜影刺客",
+        "archetype": "黑袍潜行",
+        "baseTraits": ["速度", "冷酷"],
+        "portrait": "/assets/qin-guard.png",
+        "backgroundPrompt": "未愈的秦卫士是最佳目标，却被纤细身影挡住了去路。"
+      },
+      {
+        "id": "npc-qin-softer",
+        "name": "秦卫士·动摇",
+        "archetype": "崩裂冷面",
+        "baseTraits": ["护短", "焦虑"],
+        "portrait": "/assets/qin-guard.png",
+        "backgroundPrompt": "怀中的热血与颤抖，让他第一次害怕失去。"
+      },
+      {
+        "id": "npc-palace-scribe",
+        "name": "宫廷记事官",
+        "archetype": "旁观者",
+        "baseTraits": ["谨慎", "好奇"],
+    "portrait": "/assets/温景然.png",
+        "backgroundPrompt": "执笔记录“那抹红衣挡剑”，心底第一次对丞相改观。"
+      }
+    ]
+  },
+  {
+    "id": "world-courtyard",
+    "name": "半月后·庭院晚灯",
+    "theme": "玉佩与誓约",
+    "previewImage": "/assets/庭院晚灯.png",
+    "backgroundImage": "/assets/庭院晚灯.png",
+    "npcCount": 3,
+    "npcs": [
+      {
+        "id": "npc-qin-soft",
+        "name": "秦卫士·告白前",
+        "archetype": "守诺骑士",
+        "baseTraits": ["深情", "自律"],
+        "portrait": "/assets/qin-guard.png",
+        "backgroundPrompt": "玉佩尚温，还没来得及说出口的誓言在掌心打转。"
+      },
+      {
+        "id": "npc-su-healer",
+        "name": "苏晚晚·等待",
+        "archetype": "医馆小姐",
+        "baseTraits": ["柔软", "执着"],
+        "portrait": "/assets/su-healer.png",
+        "backgroundPrompt": "她坐在石凳上，想把当年的感谢与心事一次说清。"
+      },
+      {
+        "id": "npc-lantern-boy",
+        "name": "提灯小厮",
+        "archetype": "八卦见证",
+        "baseTraits": ["机灵", "嘴快"],
+    "portrait": "/assets/温景然.png",
+        "backgroundPrompt": "负责点灯的少年，暗暗决定把今晚记录进坊间话本。"
+      }
+    ]
+  },
+  {
+    "id": "world-cards",
+    "name": "角色卡牌馆",
+    "theme": "角色合集",
+    "previewImage": "/assets/庭院晚灯.png",
+    "backgroundImage": "/assets/庭院晚灯.png",
+    "npcCount": 10,
+    "npcs": [
+      {
+        "id": "npc-card-fuchengyu",
+        "name": "傅承煜",
+        "archetype": "清隽少主",
+        "baseTraits": ["清隽", "克制"],
+        "portrait": "/assets/傅承煜.png",
+        "backgroundPrompt": "承接家族商线，风雅而不失锐利。"
+      },
+      {
+        "id": "npc-card-gulinchuan",
+        "name": "顾凛川",
+        "archetype": "雪夜侯府",
+        "baseTraits": ["冷峻", "护短"],
+        "portrait": "/assets/顾凛川.png",
+        "backgroundPrompt": "侯府少爷，寡言却心思缜密。"
+      },
+      {
+        "id": "npc-card-jiangciyuan",
+        "name": "江辞远",
+        "archetype": "赘婿谋士",
+        "baseTraits": ["温润", "深谋"],
+        "portrait": "/assets/江辞远.png",
+        "backgroundPrompt": "笑谈间藏锋，擅以棋局试人心。"
+      },
+      {
+        "id": "npc-card-linyefeng",
+        "name": "林野风",
+        "archetype": "游侠剑客",
+        "baseTraits": ["豪放", "护友"],
+        "portrait": "/assets/林野风.png",
+        "backgroundPrompt": "携风而来，剑意中带着荒野的自由。"
+      },
+      {
+        "id": "npc-card-luyanting",
+        "name": "陆衍霆",
+        "archetype": "神秘殿主",
+        "baseTraits": ["沉稳", "禁忌"],
+        "portrait": "/assets/陆衍霆.png",
+        "backgroundPrompt": "统御暗殿，鲜少有人见到他的真面目。"
+      },
+      {
+        "id": "npc-card-shenyanzhou",
+        "name": "沈砚舟",
+        "archetype": "冷峻先生",
+        "baseTraits": ["自律", "久别"] ,
+        "portrait": "/assets/沈砚舟.png",
+        "backgroundPrompt": "书房常客，三言两语便能看透人心。"
+      },
+      {
+        "id": "npc-card-sumuyan",
+        "name": "苏慕言",
+        "archetype": "戏楼名伶",
+        "baseTraits": ["风流", "机敏"],
+        "portrait": "/assets/苏慕言.png",
+        "backgroundPrompt": "台上万变，台下看破世情。"
+      },
+      {
+        "id": "npc-card-wenjingran",
+        "name": "温景然",
+        "archetype": "温氏少主",
+        "baseTraits": ["温润", "藏锋"],
+        "portrait": "/assets/温景然.png",
+        "backgroundPrompt": "笑里藏刀的温家少主，擅长布局。"
+      },
+      {
+        "id": "npc-card-xiachiyang",
+        "name": "夏炽阳",
+        "archetype": "烈阳统领",
+        "baseTraits": ["热烈", "果断"],
+        "portrait": "/assets/夏炽阳.png",
+        "backgroundPrompt": "烈阳营统领，火光里最耀眼的护盾。"
+      },
+      {
+        "id": "npc-card-xieqingxian",
+        "name": "谢清弦",
+        "archetype": "琴音公子",
+        "baseTraits": ["雅致", "温柔"],
+        "portrait": "/assets/谢清弦.png",
+        "backgroundPrompt": "琴音入夜，人间万象都成了乐谱。"
+      }
+    ]
+  }
+]
