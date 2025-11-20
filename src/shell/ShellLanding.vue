@@ -164,6 +164,14 @@ const modes = [
     summary: '在不同世界中遇见 NPC，推进好感并解锁专属剧情卡片。',
     points: ['刷新世界池', 'NPC 训练与好感', '探索点奖励回流'],
   },
+  {
+    key: 'companion',
+    title: '陪伴模式',
+    chip: 'Companion',
+    route: '/companion',
+    summary: '绑定一个长期陪伴的崽崽，在私密房间和争宠舞台之间切换体验。',
+    points: ['绑定 Maker 保存的崽崽或示例角色', '模式 A：私聊 + 关系进度 + 分身动态', '模式 B：本地 Demo 级争宠舞台'],
+  },
 ]
 
 const activeIndex = ref(0)

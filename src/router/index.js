@@ -24,6 +24,11 @@ const router = createRouter({
       component: () => import('../modes/maker/MakerMode.vue')
     },
     {
+      path: '/companion',
+      name: 'companion',
+      component: () => import('../modes/companion/CompanionMode.vue')
+    },
+    {
       path: '/explorer',
       name: 'explorer',
       component: () => import('../modes/explorer/ExplorerMode.vue')

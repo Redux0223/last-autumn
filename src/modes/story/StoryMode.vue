@@ -270,14 +270,16 @@ onBeforeUnmount(() => {
 
 .back-link {
   text-decoration: none;
-  color: var(--color-text-muted);
+  color: var(--color-text-strong);
   letter-spacing: 0.1em;
   font-size: 0.9rem;
-  border-bottom: 1px solid transparent;
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+  border: 1px solid var(--color-border-subtle);
 }
 
 .back-link:hover {
-  border-bottom-color: var(--color-border-strong);
+  border-color: var(--color-border-strong);
 }
 
 .mode-switch {

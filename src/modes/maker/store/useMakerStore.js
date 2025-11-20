@@ -1,6 +1,7 @@
 import { defineStore } from 'pinia'
 import makerPresets from '../data/maker-presets.json'
 import makerPersonas from '../data/maker-personas.json'
+import { useCompanionPersonaStore } from '@/shared/stores/useCompanionPersonaStore'
 
 const MAX_APPEARANCE = 2
 const MAX_PERSONALITY = 3
@@ -151,8 +152,10 @@ export const useMakerStore = defineStore('ultimate-maker', {
     },
     savePersona() {
       const timestamp = new Date().toISOString()
+      const persona = this.matchedPersona
       const record = {
         id: `persona-${timestamp}`,
+        name: persona?.name || null,
         summary: this.personaSummary,
         avatar: this.currentAvatarSrc,
         traits: JSON.parse(JSON.stringify(this.selectedTraits)),
@@ -161,6 +164,8 @@ export const useMakerStore = defineStore('ultimate-maker', {
       }
       this.savedPersonas.unshift(record)
       this.setStatus(`已保存「${record.summary}」`, 'success')
+      const companionPersona = useCompanionPersonaStore()
+      companionPersona.setFromMaker(record)
       return record
     },
     setStatus(message, tone = 'info') {
